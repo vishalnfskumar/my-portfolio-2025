@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Vishal Kumar — Portfolio</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Vishal Kumar — Junior Data Analyst | Portfolio" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- animated color blobs (CSS) -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="b1"></span><span class="b2"></span><span class="b3"></span><span class="b4"></span>
+  </div>
+
+  <!-- canvas for particles -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- lightning overlay -->
+  <div id="lightning" aria-hidden="true"></div>
+
+  <!-- bubble gesture container (creates bubbles for pointer & touch) -->
+  <div id="bubble-layer" aria-hidden="true"></div>
+
+  <!-- page wrapper -->
+  <div class="site">
+    <header class="site-header">
+      <div class="logo">
+        <svg viewBox="0 0 48 48" width="36" height="36" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#ff4dd2"/></linearGradient></defs>
+          <rect x="2" y="2" width="44" height="44" rx="10" fill="url(#g)"/>
+          <path d="M12 34L34 14" stroke="#051019" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div class="brand">
+          <strong><!-- REPLACE: NAME -->Vishal Kumar</strong>
+          <small><!-- REPLACE: ROLE -->Data Analyst</small>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-left">
+          <div class="eyebrow">Hello — I build data stories</div>
+          <h1>I’m <span class="neon-text"><!-- REPLACE: NAME SHORT -->Vishal Kumar</span></h1>
+          <p class="lead">Data Analyst</p>
+
+          <div class="cta">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn primary" href="https://github.com/vishalnfskumar" class="btn btn-primary py-3 px-4">GitHub</a> 
+            <a class="btn primary" href="https://www.linkedin.com/in/vishal013" class="btn btn-primary py-3 px-4">LinkedIn</a> 
+            <a class="btn primary" href="https://www.instagram.com/sing_h_life?igsh=MW12Nm03OWp2bHdmeg==" class="btn btn-primary py-3 px-4">Instagram</a> 
+          </div>
+
+          <ul class="quick-stats" aria-hidden="true">
+            <li><strong>10+ </strong><span> Projects</span></li>
+            <li><strong>1</strong><span> Internship</span></li>
+            <li><strong>100+</strong><span> Hours Learning</span></li>
+          </ul>
+        </div>
+
+        <aside class="hero-right">
+          <div class="profile-card" id="profileCard">
+            <div class="photo">
+              <img src="images/front-image.jpg" alt="Vishal Kumar photo" onerror="this.src='images/profile-placeholder.png'">
+            </div>
+            <div class="card-info">
+              <h3><!-- REPLACE: NAME --> Vishal Kumar</h3>
+              <p class="muted">Data Analyst • Patna, Bihar</p>
+              <div class="badges">
+                <span>Excel</span><span>Power BI</span><span>SQL</span><span>Tableau</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel">
+      <h2>About me</h2>
+      <div class="panel-grid">
+        <div class="card">
+          <p>I turn messy data into meaningful insights and dashboards. While still in college, I've worked on personal and academic projects that involve.
+									  I'm currently developing strong skills in MS Excel, SQL, Power Bl, and Tableau,
+									 with a focus on turning raw data into actionable insights and impactful visualizations. </p>
+          <ul class="list">
+            ✅ Data cleaning and analysis using Excelz</p>
+            ✅ Writing SQL queries to retrieve and manage data</p>
+            ✅ Building interactive dashboards with Power BI and Tableau</p>
+            ✅ Understanding data trends to support better decision-making</p>
+          <h1 class="big"></h1>
+								<h2 class="mb-4">📊 Why Data Analytics?</h2>
+								
+								<p>Business decisions thrive on data, and I love being the bridge between numbers and strategy. With a strong foundation in business principles and growing expertise in tools like Excel, SQL, and Python, I'm building the skills to help organizations make smarter, data-driven decisions.</p>
+								
+          </ul>
+        </div>
+
+        <div class="card small">
+          <h4>Interests / Hobby</h4>
+          <p><strong><a class="btn primary"  class="btn btn-primary py-3 px-4">Gaming</a></p>
+           <a class="btn primary"  class="btn btn-primary py-3 px-4">Traveling</a> 
+          <p><strong><a class="btn primary"  class="btn btn-primary py-3 px-4">Fitness & Gym</a> </p>  
+             <a class="btn primary"  class="btn btn-primary py-3 px-4">Reading Manga</a> 
+              
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill card"><div class="meta"><strong>Ms-excel</strong><span>^</span></div><div class="bar"><div class="fill" data-percent="100%"></div></div></div>
+        <div class="skill card"><div class="meta"><strong>Power BI</strong><span>^</span></div><div class="bar"><div class="fill" data-percent="100%"></div></div></div>
+        <div class="skill card"><div class="meta"><strong>SQL</strong><span>^</span></div><div class="bar"><div class="fill" data-percent="100%"></div></div></div>
+        <div class="skill card"><div class="meta"><strong>Tableau</strong><span>^</span></div><div class="bar"><div class="fill" data-percent="100%"></div></div></div>
+        <div class="skill card"><div class="meta"><strong>Python</strong><span>^</span></div><div class="bar"><div class="fill" data-percent="100%"></div></div></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project card">
+          <div class="thumb"><img src="images/proj_1.jpg.png" alt="Retail Sales Dashboard" onerror="this.src='images/project-placeholder.png'"></div>
+          <div class="project-body">
+            <h3>HR Ms-Excel Dashboard Project</h3>
+            <p>This project contains an HR analytics dashboard built using Ms-excel, along with visuals</p>
+            <div class="tags"><span>Excel / </span><span>Power Quarry / </span><span> Dashboard</span></div>
+          </div>
+        </article>
+
+        <article class="project card">
+          <div class="thumb"><img src="images/proj_2.png" alt="Customer Segmentation" onerror="this.src='images/project-placeholder.png'"></div>
+          <div class="project-body">
+            <h3>Data Analysis using SQL Project</h3>
+            <p>Performed KPI data analysis on PizzaHut sales data using SQL to improve the customer quality</p>
+            <div class="tags"><span>SQL / </span><span> Powerpoint</span></div>
+          </div>
+        </article>
+
+                <article class="project card">
+          <div class="thumb"><img src="images/pro_3.png" alt="Customer Segmentation" onerror="this.src='images/project-placeholder.png'"></div>
+          <div class="project-body">
+            <h3>Data Analysis Power BI</h3>
+            <p>Internship Project | Data Analyst @ Elevate Labs.Build a simple interactive dashboard to visualize sales performance by product, region, and month using Power BI</p>
+            <div class="tags"><span>Powerbi / </span><span> Power Quarry</span></div>
+          </div>
+        </article>
+
+        <article class="project card">
+          <div class="thumb"><img src="images/proj_4.png" alt="HR Dashboard" onerror="this.src='images/project-placeholder.png'"></div>
+          <div class="project-body">
+            <h3>Superstore Sales Dashboard – Power BI</h3>
+            <p>Dynamic Power BI dashboard built using Superstore sales data. The goal was to uncover business insights and tell a compelling data-driven story using visualizations</p>
+            <div class="tags"><span>Powerbi / </span><span>Power Query</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="panel">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item card">
+          <h4>Data Analyst Intern</h4>
+          <h2>ElevateLabs</h2>
+          <small>Aug 2025-Present</small>
+         <p class="mt-4">Collected, cleaned, and organized large datasets to ensure accuracy and consistency for analysis.
+							<ul>
+								<li>Developed interactive dashboards and reports using Power BI and Excel to track KPIs and business performance.</li>
+                                <li>Performed exploratory data analysis (EDA) to identify trends, patterns, and actionable insights.</li>
+        </div>
+
+        <div class="timeline-item card">
+          <span class="position">SPREAD SMILE </span>
+          <h2>Volunteer</h2>
+         <span class="date">2023</span>
+          <li>Coordinated a Diwali social impact project, organizing donation drives and leading a team to distribute festive items.</li>
+					<li>Raised funds through strategic outreach and peer engagement, securing resources to benefit 70+ underprivileged children</li>
+      </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="panel">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="timeline-item card">
+          <h2>Bachelor of Business Administration</h2>
+          <span class="position">	CIMAGE Professional College</span>
+          <span class="date">(2023-26)</span>
+          <p class="mt-4">Year-3.</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item card">
+          	<h2>Commerce(I.com)</h2>
+          <span class="position">Patna Collegiate School</span>
+          <span class="date">(2021-2023)</span>
+          	<p class="mt-4">Grade: 75%.</p>
+      </div>
+    </section>
+
+	<div class="col-md-7 ftco-animate text-center"></div>
+    <h2>I love to solve<span> business problems</span> </h2>
+    <!-- CONTACT -->
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <div class="panel-grid">
+        <div class="card">
+          <form id="contactForm">
+            <label><input type="text" name="name" placeholder="Your name" required></label>
+            <label><input type="email" name="email" placeholder="Your email" required></label>
+            <label><textarea name="message" rows="5" placeholder="Brief message"></textarea></label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Send message</button>
+              <a class="btn" href="mailto:<!-- REPLACE: EMAIL -->vishal@example.com">Or email me</a>
+            </div>
+          </form>
+        </div>
+        <aside class="card small">
+          <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <button class="btn primary" type="submit">Contact me</button>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Bihar, India</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-phone2"></span>
+          		</div>
+          		<h3 class="mb-4">Contact Number</h3>
+	            <p><a href="tel://0101010101">+91 8797092609</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:info@yoursite.com">vishalnfskumar@gmail.com</a></p>
+	          </div>
+          </div>
+
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+				<a class="btn primary" href="https://github.com/vishalnfskumar/my-resume-2025" class="btn btn-primary py-3 px-4">resume</a> 
+	          </div>
+          </div>
+
+    <footer class="site-footer">
+      <small>© <span id="year"></span> <!-- REPLACE: NAME -->Vishal Kumar — crafted with AI ✨</small>
+    </footer>
+  </div>
+
+  <script defer src="js/main.js"></script>
+</body>
+</html>
